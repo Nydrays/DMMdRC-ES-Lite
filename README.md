@@ -15,19 +15,19 @@ En **[Releases](https://github.com/Nydrays/DMMdRC-ES-Lite/releases/latest)** hay
 
 **Paso 1.** En esta página, haz clic en **Releases** (columna de la derecha) → **DMMdRC-ES-Lite v1.0**.
 
-![Paso 1](guia/1-releases.png)
+[![Paso 1](guia/1-releases.png)](guia/1-releases.png)
 
 **Paso 2.** Baja hasta **Assets** y haz clic en **DMMdRC-ES-Lite-v1.0.exe** (instalador, recomendado). La opción **portable.zip** es solo si prefieres copiar los archivos a mano dentro de la carpeta del juego.
 
-![Paso 2](guia/2-descargar.png)
+[![Paso 2](guia/2-descargar.png)](guia/2-descargar.png)
 
 **Paso 3.** Abre el archivo descargado y pulsa **INSTALAR PARCHE**. Si Windows avisa de que el programa no tiene firma: **Más información → Ejecutar de todas formas**. Si no encuentra el juego, pulsa **Cambiar...** y elige la carpeta donde está instalado.
 
-![Paso 3](guia/3-instalar.png)
+[![Paso 3](guia/3-instalar.png)](guia/3-instalar.png)
 
 **Paso 4.** Si aparece la pregunta de las imágenes en inglés, pulsa **Sí** para tener también los menús y dibujos en inglés (43 MB), o **No** para dejarlos como estén.
 
-![Paso 4](guia/4-imagenes-en-ingles.png)
+[![Paso 4](guia/4-imagenes-en-ingles.png)](guia/4-imagenes-en-ingles.png)
 
 Para desinstalar: abre el instalador otra vez y pulsa **Desinstalar**. Si usas el portable, borra `nss-patch.npa`, `DMMdRCES.ttf` y `version.dll` de la carpeta del juego.
 
