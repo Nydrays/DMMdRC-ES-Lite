@@ -11,25 +11,25 @@ En **[Releases](https://github.com/Nydrays/DMMdRC-ES-Lite/releases/latest)** hay
 - **`DMMdRC-ES-Lite-v1.0.exe`** — Instalador (recomendado). Busca el juego, lo pone en español y crea un acceso directo. Si tu juego no tiene las imágenes en inglés, te pregunta si quieres descargarlas e instalarlas (extra opcional, 43 MB).
 - **`DMMdRC-ES-Lite-v1.0-portable.zip`** — Portable (sin instalador). Descomprime todo su contenido dentro de la carpeta del juego (donde está `DMMdrc.exe`) y abre el juego.
 
-## Instalación
+## 🧭 ¿No sabes usar GitHub? Guía rápida con imágenes
 
-### Instalador (recomendado)
+**Paso 1.** En esta página, haz clic en **Releases** (columna de la derecha) → **DMMdRC-ES-Lite v1.0**.
 
-1. Abre `DMMdRC-ES-Lite-v1.0.exe`. Si Windows avisa de que el programa no tiene firma: **«Más información» → «Ejecutar de todas formas»**.
-2. Pulsa **INSTALAR PARCHE**.
-3. Si no encuentra el juego, pulsa **Cambiar...** y elige la carpeta donde está instalado.
-4. Si tu juego aún no tiene las imágenes en inglés, te preguntará si quieres descargarlas e instalarlas.
-5. Listo. Se crea el acceso directo **«DRAMAtical Murder re:connect (Español)»**.
+![Paso 1](guia/1-releases.png)
 
-Para desinstalar: abre el instalador otra vez y pulsa **Desinstalar**.
+**Paso 2.** Baja hasta **Assets** y haz clic en **DMMdRC-ES-Lite-v1.0.exe** (instalador, recomendado). La opción **portable.zip** es solo si prefieres copiar los archivos a mano dentro de la carpeta del juego.
 
-### Portable (sin instalador)
+![Paso 2](guia/2-descargar.png)
 
-1. Descomprime `DMMdRC-ES-Lite-v1.0-portable.zip` **dentro de la carpeta del juego**.
-2. Si pregunta por reemplazar archivos, di que **Sí**.
-3. Abre el juego: el texto ya está en español.
+**Paso 3.** Abre el archivo descargado y pulsa **INSTALAR PARCHE**. Si Windows avisa de que el programa no tiene firma: **Más información → Ejecutar de todas formas**. Si no encuentra el juego, pulsa **Cambiar...** y elige la carpeta donde está instalado.
 
-Contiene solo lo necesario: `nss-patch.npa`, `DMMdRCES.ttf` y `version.dll`. Para quitarlo, bórralos.
+![Paso 3](guia/3-instalar.png)
+
+**Paso 4.** Si aparece la pregunta de las imágenes en inglés, pulsa **Sí** para tener también los menús y dibujos en inglés (43 MB), o **No** para dejarlos como estén.
+
+![Paso 4](guia/4-imagenes-en-ingles.png)
+
+Para desinstalar: abre el instalador otra vez y pulsa **Desinstalar**. Si usas el portable, borra `nss-patch.npa`, `DMMdRCES.ttf` y `version.dll` de la carpeta del juego.
 
 ## Imágenes en inglés (opcional)
 
