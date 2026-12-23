@@ -1,0 +1,62 @@
+LICENCIAS Y ATRIBUCIÓN
+======================
+
+Este paquete contiene una fuente llamada "DMMdRCES.ttf", derivada de
+la fuente libre Migu 1M, que a su vez combina:
+
+  - M+ FONTS (Copyright (C) 2002-2019 M+ FONTS PROJECT)
+  - IPA Font (Copyright (C) Information-technology Promotion Agency,
+    Japan (IPA), 2003-2011)
+  - Migu (Copyright (C) 2002-2015 M+ FONTS PROJECT / IPA)
+
+La fuente se ha modificado para:
+  - renombrarla a "DMMdRCES";
+  - mapear los caracteres españoles (á é í ó ú ü ñ Á É Í Ó Ú Ü Ñ ¡ ¿ « »)
+    a los códigos de media anchura que usa el motor del juego.
+
+Las métricas (ancho de cada carácter) son idénticas a las de MS Gothic,
+por lo que el texto ocupa exactamente lo mismo.
+
+
+M+ FONTS LICENSE
+----------------
+
+These fonts are free software.
+Unlimited permission is granted to use, copy, and distribute them, with
+or without modification, either commercially or noncommercially.
+THESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY FOR MERCHANTABILITY
+OR FITNESS FOR A PARTICULAR PURPOSE.
+
+
+IPA FONT LICENSE 1.0
+--------------------
+
+La fuente derivada se distribuye bajo la IPA Font License Agreement v1.0.
+El texto completo está en el archivo:
+
+  IPA_Font_License_Agreement_v1.0.txt
+
+
+NOTA
+----
+
+El juego DRAMAtical Murder re:connect, sus imágenes, audio, texto original
+y ejecutable pertenecen a Nitro+CHiRAL / Nitroplus y a sus licenciantes.
+Este parche no incluye el juego ni ninguno de sus archivos originales.
+
+Este paquete corresponde a la edición Lite (solo texto):
+  - incluye nss-patch.npa (traducción del texto), DMMdRCES.ttf (fuente)
+    y version.dll (compatibilidad de idioma y carga privada de la fuente);
+  - no incluye ni redistribuye el juego, sus imágenes, su ejecutable,
+    ni los archivos del parche inglés (su cg-patch.npa / nss-patch.npa).
+    Las imágenes en inglés, si aparecen, proceden del parche inglés que
+    el jugador tenga instalado.
+
+Créditos del parche inglés de DRAMAtical Murder re:connect
+(foros de Aarinfantasy), del que parte esta traducción:
+  iz, good haro, chikan, annette, sunny, rhys, ren, yum, myth,
+  rocbase y Swiftnissity.
+Su parche está archivado en:
+  https://archive.org/details/dmmd-reconnect-fullset
+Ese archivo no forma parte de este paquete: el instalador solo
+lo descarga (cg-patch.npa) si el jugador lo pide expresamente.
